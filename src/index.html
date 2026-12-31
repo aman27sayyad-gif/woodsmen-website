@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Woodsmen. The art of making</title>
+<meta name="claude:search" content="Interactive 3D showcase website for Woodsmen furniture. Scroll to watch a wooden chair build itself from the three strokes of the logo, then drag to turn it, change the wood and seat fabric or take it apart. Also shows a table, lounge chair and sideboard, a workshop film and an enquiry form. Deep burgundy turning to warm cream.">
+<meta name="description" content="Woodsmen furniture. Build a chair in 3D, choose the timber and see how it is made.">
+<meta name="theme-color" content="#3F0E14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='700 540 600 600'%3E%3Crect x='700' y='540' width='600' height='600' rx='90' fill='%233F0E14'/%3E%3Cpath transform='translate(75 60) scale(.92)' fill='%23F3E9DD' d='M752 740 850 735 939 892 910 935 850 920zM887 740 985 735 1074 890 1045 935 985 920zM1025 760 1050 735 1120 735 1249 939 1165 939z'/%3E%3C/svg%3E">
+<style>/*CSS*/</style>
+</head>
+<body>
+<a class="skip" href="#customise">Skip to the customiser</a>
+<div id="daylight" aria-hidden="true"></div>
+<canvas id="stage" role="img" aria-label="Interactive 3D view of Woodsmen furniture"></canvas>
+
+<nav aria-label="Main">
+  <a class="brand" href="#top" aria-label="Woodsmen, back to top"><span data-logo="mark"></span><span data-logo="word"></span></a>
+  <div class="links"><a href="#grain">Making</a><a href="#customise">Customise</a><a href="#collection">Collection</a><a href="#workshop">Workshop</a></div>
+  <a class="btn" href="#enquire">Enquire</a>
+</nav>
+
+<main>
+<section id="top" data-t class="hero" style="--h:170vh"><div class="pin">
+  <div class="herotext"><h1>The art of making</h1><p>Furniture cut, joined and finished in solid wood.</p><a class="cue" href="#grain">Scroll to build a chair</a></div>
+</div></section>
+
+<section id="grain" data-t style="--h:200vh"><div class="pin"><div class="copy">
+  <h2>It starts with the grain</h2><p>Every board is read before it is cut. The lines decide which piece becomes a leg, and which one you will rest your back on.</p></div></div></section>
+
+<section id="cut" data-t style="--h:220vh"><div class="pin"><div class="copy">
+  <h2>Thirteen parts, one chair</h2><p>Each part is shaped for a single place in a single chair. The three strokes of our mark hold up the back.</p></div></div></section>
+
+<section id="joint" data-t style="--h:220vh"><div class="pin"><div class="copy">
+  <h2>The joint does the holding</h2><p>A tenon slides into its mortise and the leg closes over both rails. Keep scrolling to push it home.</p></div></div></section>
+
+<section id="finish" data-t class="light" style="--h:200vh"><div class="pin"><div class="copy">
+  <h2>Oil brings it to life</h2><p>The finish goes on last, and the colour that was always in the wood comes up. Drag the chair to walk around it.</p></div></div></section>
+
+<section id="customise" data-t class="light" style="--h:210vh"><div class="pin"><div class="copy right panel">
+  <h2>Make it yours</h2>
+  <fieldset><legend>Wood</legend><div class="sw">
+    <label><input id="wood-1" type="radio" name="wood" value="oak" checked><i style="--c:#c4935a;--d:#94602f"></i>Natural oak</label>
+    <label><input id="wood-2" type="radio" name="wood" value="walnut"><i style="--c:#74492a;--d:#3f2414"></i>Walnut</label>
+    <label><input id="wood-3" type="radio" name="wood" value="smoked"><i style="--c:#64483a;--d:#35241c"></i>Smoked oak</label>
+    <label><input id="wood-4" type="radio" name="wood" value="black"><i style="--c:#332d2b;--d:#141111"></i>Black ash</label></div></fieldset>
+  <fieldset><legend>Seat</legend><div class="sw">
+    <label><input id="fabric-5" type="radio" name="fabric" value="burgundy" checked><i style="--c:#54121a;--d:#54121a"></i>Burgundy wool</label>
+    <label><input id="fabric-6" type="radio" name="fabric" value="cream"><i style="--c:#e2d6c2;--d:#e2d6c2"></i>Cream bouclé</label>
+    <label><input id="fabric-7" type="radio" name="fabric" value="tan"><i style="--c:#a8713f;--d:#a8713f"></i>Tan wool</label>
+    <label><input id="fabric-8" type="radio" name="fabric" value="ink"><i style="--c:#34302f;--d:#34302f"></i>Charcoal wool</label></div></fieldset>
+  <label class="range"><span>Take it apart</span><input id="apart" type="range" min="0" max="100" value="0"></label>
+  <label class="check"><input id="sizes" type="checkbox"><span>Show sizes</span></label>
+  <p class="spec" data-spec aria-live="polite"></p>
+  <a class="btn solid" href="#enquire" data-enquire="Three Stroke Chair">Enquire about this chair</a>
+</div></div></section>
+
+<section id="collection" data-t class="light" style="--h:180vh"><div class="pin"><div class="copy narrow">
+  <h2>Slant Table</h2><p>The same three strokes, grown to table height and holding up one long top.</p><p class="size">220 × 96 × 74 cm</p><a class="btn" href="#enquire" data-enquire="Slant Table">Enquire</a></div></div></section>
+
+<section data-t class="light" style="--h:180vh"><div class="pin"><div class="copy right narrow">
+  <h2>Lean Lounge Chair</h2><p>Low, deep and open at the sides, with arms shaped like a plane handle.</p><p class="size">74 × 86 × 84 cm</p><a class="btn" href="#enquire" data-enquire="Lean Lounge Chair">Enquire</a></div></div></section>
+
+<section data-t class="light" style="--h:190vh"><div class="pin"><div class="copy narrow">
+  <h2>Bevel Sideboard</h2><p>Three doors of slanted slats, each cut at the angle of the mark.</p><p class="size">174 × 44 × 75 cm</p><div class="row"><button class="btn solid" id="doors" type="button" aria-pressed="false">Open the doors</button><a class="btn" href="#enquire" data-enquire="Bevel Sideboard">Enquire</a></div></div></div></section>
+
+<section id="workshop" data-t aria-label="Workshop film" data-solid><div class="pin">
+  <video id="film" muted loop playsinline preload="none" data-src="workshop.mp4" poster="workshop.jpg"></video><canvas id="veil" aria-hidden="true"></canvas>
+  <div id="filmtext"><h2>Made by hand, in the workshop</h2><button class="btn" id="filmbtn" type="button">Pause film</button></div>
+</div></section>
+</main>
+
+<section id="enquire" data-solid>
+  <div class="ask"><h2>Tell us what you would like made</h2><p>Start from a piece you liked, or describe something new.</p></div>
+  <form id="form">
+    <fieldset><legend>Piece</legend><div class="pick">
+      <label><input id="piece-9" type="radio" name="piece" value="Three Stroke Chair" checked><span>Three Stroke Chair</span></label><label><input id="piece-10" type="radio" name="piece" value="Slant Table"><span>Slant Table</span></label><label><input id="piece-11" type="radio" name="piece" value="Lean Lounge Chair"><span>Lean Lounge Chair</span></label><label><input id="piece-12" type="radio" name="piece" value="Bevel Sideboard"><span>Bevel Sideboard</span></label><label><input id="piece-13" type="radio" name="piece" value="Something new"><span>Something new</span></label></div></fieldset>
+    <p class="spec">Your choice: <span data-spec></span></p>
+    <div class="two"><label>Name<input id="who" name="name" autocomplete="name" required></label><label>Email or phone<input id="reach" name="contact" autocomplete="email" required></label></div>
+    <label>Notes<textarea id="note" name="note" rows="3" placeholder="Size, room, date you need it"></textarea></label>
+    <button class="btn solid" type="submit">Prepare my enquiry</button>
+    <div id="result" tabindex="-1" hidden><p>Your enquiry is ready. This preview site does not send messages yet, so copy it for now.</p><pre id="summary"></pre><button class="btn" type="button" id="copy">Copy enquiry</button> <span id="copied" role="status"></span></div>
+  </form>
+  <footer><span data-logo="all" class="big"></span><p>Preview site. The furniture shown is concept design.</p><a href="#top">Back to top</a></footer>
+</section>
+<p id="nogl">This page shows furniture in 3D, and this browser has WebGL turned off. Try the latest Chrome, Safari or Edge.</p>
+<script>/*JS*/</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
